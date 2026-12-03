@@ -1,0 +1,422 @@
+{
+  "project_name": "CARNIVAL — Handmade by Young Creators",
+  "archetype": "ORGANIC & EARTHY fused with WARM GOUACHE BOUTIQUE & EDITORIAL PRECISION",
+  "target_audience": "Families, craft collectors, boutique shoppers, community supporters, art and handmade design lovers",
+  "theme": "Light, warm paper/cream boutique with terracotta, burnt orange, chocolate brown and burnished gold accents",
+  "art_direction_narrative": "A high-craft childhood atelier that treats four young creators' pieces with the museum-grade reverence of luxury ceramics and the warmth of a sunlit bazaar. Tactile paper grain, arched editorial framing, masked kinetic reveals, and gouache storybook charm.",
+  "color_palette": {
+    "cream_canvas": "#FAF6EE",
+    "cream_warm_surface": "#F4EBD9",
+    "terracotta": "#C85A32",
+    "terracotta_hover": "#B34A24",
+    "burnt_orange": "#E07A2C",
+    "burnt_orange_light": "#FDEED9",
+    "chocolate_brown": "#2C1810",
+    "chocolate_soft": "#4A2E20",
+    "gold_accent": "#D4AF37",
+    "gold_subtle": "#F6E8B1",
+    "olive_foliage": "#4A5D4E",
+    "border_tint": "rgba(44, 24, 16, 0.12)",
+    "card_bg": "#FFFFFF",
+    "card_warm": "#FAF4E8"
+  },
+  "typography": {
+    "google_fonts_embed": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap",
+    "heading_font": "'Cormorant Garamond', 'Playfair Display', serif",
+    "body_font": "'Plus Jakarta Sans', sans-serif",
+    "accent_display": "'Playfair Display', serif",
+    "rules": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#2C1810] leading-[1.08]",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-[#2C1810]",
+      "h3_card": "text-xl sm:text-2xl font-semibold text-[#2C1810]",
+      "overlines": "text-xs font-bold uppercase tracking-[0.25em] text-[#C85A32]",
+      "body": "text-base text-[#4A2E20]/80 leading-relaxed font-normal",
+      "price_tag": "font-serif text-2xl font-bold text-[#C85A32]"
+    }
+  },
+  "motion_specification": {
+    "lenis": "Integrated smooth scrolling instance with lerp: 0.08, smoothWheel: true",
+    "hero_signature_reveal": {
+      "type": "Line-by-line masked translation reveal with stagger",
+      "initial": { "y": "100%", "opacity": 0 },
+      "animate": { "y": "0%", "opacity": 1 },
+      "transition": { "duration": 0.9, "ease": [0.22, 1, 0.36, 1], "staggerChildren": 0.12 }
+    },
+    "arch_frame_parallax": {
+      "scale_hover": 1.03,
+      "transition": { "duration": 0.4, "ease": "easeOut" }
+    },
+    "editorial_marquee": {
+      "speed": "Very slow fluid drift, ~28s cycle",
+      "style": "Low contrast, Warm Beige/Cream background with Chocolate Brown and Terracotta accents, massive item gaps"
+    },
+    "scroll_trigger": {
+      "viewport": { "once": true, "margin": "-80px" },
+      "transition": { "duration": 0.6, "ease": [0.16, 1, 0.3, 1] }
+    }
+  },
+  "logo_and_brand_mark": {
+    "concept": "Hand-chiseled sunburst seal enclosing four curved petals representing the four young creators, titled 'CARNIVAL' in bespoke serif lettering with a small hand-drawn terracotta star symbol.",
+    "favicon_svg": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23C85A32'/><circle cx='50' cy='50' r='38' fill='%23FAF6EE'/><path d='M50 20 L58 38 L78 38 L62 50 L68 70 L50 58 L32 70 L38 50 L22 38 L42 38 Z' fill='%23D4AF37'/><circle cx='50' cy='50' r='10' fill='%232C1810'/></svg>"
+  },
+  "product_collection": [
+    {
+      "id": "keychain-lightning",
+      "name": "Lightning Bolt Keychain",
+      "price": 25,
+      "price_formatted": "₹25",
+      "creator": "Shishir",
+      "creator_role": "Craft Sculptor & Smith",
+      "tagline": "A pocket spark of electric courage",
+      "short_desc": "Handcrafted miniature lightning bolt charm strung on burnished brass hardware with sealed protective coat.",
+      "full_desc": "Designed to bring energy into everyday carry. Shishir cuts each bolt with tactile angles, hand-burnishing the edges and dipping it in high-gloss waterproof sealant. Lightweight yet sturdy, it clicks softly against keys like a pocket talisman.",
+      "materials": ["Reclaimed basswood & acrylic core", "Burnished brass split ring", "Non-toxic gouache & protective gloss varnish"],
+      "process": "Template cut by hand -> Bevel sanding -> Triple-coat pigment wash -> Final gloss cure -> Ring assembly",
+      "accent_color": "#E07A2C",
+      "icon_symbol": "zap",
+      "image_url": "https://images.unsplash.com/photo-1620619767323-b95a89183081?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGhhbmRtYWRlJTIwdG95JTIwY3JhZnR8ZW58MHx8fHwxNzk2Mjk5MDAzfDA&ixlib=rb-4.1.0&q=85",
+      "aspect_ratio": "4/5"
+    },
+    {
+      "id": "coconut-superhero",
+      "name": "Coconut-Shell Superhero Toy",
+      "price": 25,
+      "price_formatted": "₹25",
+      "creator": "Saketh",
+      "creator_role": "Eco-Toy Artisan",
+      "tagline": "Organic shell turned desktop defender",
+      "short_desc": "Natural polished coconut shell hand-painted with heroic mask motifs, wobble-weighted base.",
+      "full_desc": "Harvested from fallen dry coconut shells in local gardens. Saketh sands away coarse husks until the woodgrain glows warm, paints bold superhero eyes with mineral pigments, and weights the base so it nods and wobbles happily on any desk.",
+      "materials": ["Sun-dried natural coconut half-shell", "Sand-weighted stone core", "Earth-safe tempera paints & beeswax polish"],
+      "process": "Shell husk peeling & sanding -> Internal pebble counterweight setting -> Character painting -> Natural beeswax buffing",
+      "accent_color": "#C85A32",
+      "icon_symbol": "shield",
+      "image_url": "https://images.unsplash.com/photo-1621719456129-ddaa16536dae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxjb2xvcmZ1bCUyMGhhbmRtYWRlJTIwdG95JTIwY3JhZnR8ZW58MHx8fHwxNzk2Mjk5MDAzfDA&ixlib=rb-4.1.0&q=85",
+      "aspect_ratio": "4/5"
+    },
+    {
+      "id": "panda-pen-holder",
+      "name": "Panda Cardboard Pen Holder",
+      "price": 50,
+      "price_formatted": "₹50",
+      "creator": "Tanvi",
+      "creator_role": "Papercraft & Character Designer",
+      "tagline": "Cheerful desk companion that guards your pens",
+      "short_desc": "Multi-ply reinforced upcycled cardboard cylinder shaped with panda ears and gentle ink-brushed smile.",
+      "full_desc": "Engineered from discarded thick carton tubes saved from book shipments. Tanvi folds, rivets, and reinforces the base to hold up to 18 pens without tipping over. The friendly panda face is hand-stenciled with deep charcoal and rosy cheek tints.",
+      "materials": ["Heavyweight upcycled tube board", "Handmade cotton rag paper lining", "Charcoal ink & water-resistant matte topcoat"],
+      "process": "Rigid cylinder precision cutting -> Internal rag paper lining -> Ear-flange origami mounting -> Detailed face brushwork",
+      "accent_color": "#2C1810",
+      "icon_symbol": "box",
+      "image_url": "https://images.unsplash.com/photo-1590605095243-072811dbe64c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxoYW5kbWFkZSUyMGNyYWZ0cyUyMGNlcmFtaWNzJTIwcG90dGVyeXxlbnwwfHx8fDE3OTYyOTkwMDN8MA&ixlib=rb-4.1.0&q=85",
+      "aspect_ratio": "4/5"
+    },
+    {
+      "id": "elephant-planter",
+      "name": "Hand-Painted Elephant Planter",
+      "price": 75,
+      "price_formatted": "₹75",
+      "creator": "Sriharini",
+      "creator_role": "Clay Sculptress & Colorist",
+      "tagline": "Traditional elephant silhouette reimagined for succulents",
+      "short_desc": "Sculpted terracotta clay elephant with ornate gold-foiled howdah patterning and drainage hollow.",
+      "full_desc": "The crown jewel of the Carnival collection. Sriharini molds local terracotta clay by hand, carving traditional festive saddle patterns inspired by carnival parades. Finished with subtle gold mica highlights that catch the morning window light.",
+      "materials": ["Natural sun-baked red terracotta clay", "Gold mica mineral powder", "Plant-safe sealed interior basin"],
+      "process": "Clay wedging & trunk shaping -> Hollow chamber scooping -> 48-hour shade drying -> Intricate needlework & gold wash",
+      "accent_color": "#D4AF37",
+      "icon_symbol": "sparkles",
+      "image_url": "https://images.unsplash.com/photo-1633412644980-ee03f82fb511?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBoYW5kaWNyYWZ0JTIwY2xheSUyMGFydHxlbnwwfHx8fDE3OTYyOTkwMDl8MA&ixlib=rb-4.1.0&q=85",
+      "aspect_ratio": "4/5"
+    }
+  ],
+  "creators_data": [
+    {
+      "id": "shishir",
+      "name": "Shishir",
+      "age": 12,
+      "role": "Wood & Charm Sculptor",
+      "piece": "Lightning Bolt Keychain (₹25)",
+      "quote": "I wanted something you can hold tight in your palm before a big test or adventure.",
+      "story": "Loves comic books and architectural miniatures. Shishir spends weekends collecting clean offcuts from his uncle's carpentry bench, shaping them into tactile emblems.",
+      "avatar_illustration": {
+        "bg": "#FDEED9",
+        "border": "#E07A2C",
+        "symbol": "⚡",
+        "label": "The Dynamo"
+      }
+    },
+    {
+      "id": "saketh",
+      "name": "Saketh",
+      "age": 11,
+      "role": "Upcycled Toy Inventor",
+      "piece": "Coconut-Shell Superhero (₹25)",
+      "quote": "Every coconut has a face waiting inside if you sand it down with patience.",
+      "story": "A curious builder fascinated by discarded organic forms. Saketh cleans coconuts using river sand and invents superhero personas with bright cape accents.",
+      "avatar_illustration": {
+        "bg": "#F4EBD9",
+        "border": "#C85A32",
+        "symbol": "🛡️",
+        "label": "The Inventor"
+      }
+    },
+    {
+      "id": "sriharini",
+      "name": "Sriharini",
+      "age": 13,
+      "role": "Clay Artisan & Miniature Painter",
+      "piece": "Hand-Painted Elephant (₹75)",
+      "quote": "Carnivals in my hometown always have elephants decorated with flowers and gold cloth.",
+      "story": "Deeply inspired by folk temple murals and terracotta pottery. Sriharini uses fine needles and cat-hair brushes to paint delicate floral swirls onto clay animals.",
+      "avatar_illustration": {
+        "bg": "#FBF3DE",
+        "border": "#D4AF37",
+        "symbol": "🐘",
+        "label": "The Colorist"
+      }
+    },
+    {
+      "id": "tanvi",
+      "name": "Tanvi",
+      "age": 10,
+      "role": "Papercraft & Story Illustrator",
+      "piece": "Panda Cardboard Pen Holder (₹50)",
+      "quote": "Your desk shouldn't be boring. A smiling panda makes homework feel like playtime.",
+      "story": "Obsessed with origami, wildlife documentaries, and stationery. Tanvi turns corrugated packaging into sturdy, delightful desk companions.",
+      "avatar_illustration": {
+        "bg": "#EFE6DC",
+        "border": "#2C1810",
+        "symbol": "🐼",
+        "label": "The Storyteller"
+      }
+    }
+  ],
+  "memory_game_spec": {
+    "title": "Carnival Atelier Match",
+    "subtitle": "Test your memory with the four handmade creations. Match all 4 pairs in as few flips as possible!",
+    "cards_count": 8,
+    "pairs": [
+      {
+        "pair_id": "bolt",
+        "name": "Lightning Bolt",
+        "creator": "Shishir",
+        "icon": "⚡",
+        "color": "#E07A2C",
+        "tag": "Keychain"
+      },
+      {
+        "pair_id": "hero",
+        "name": "Coconut Hero",
+        "creator": "Saketh",
+        "icon": "🥥",
+        "color": "#C85A32",
+        "tag": "Eco-Toy"
+      },
+      {
+        "pair_id": "panda",
+        "name": "Panda Tube",
+        "creator": "Tanvi",
+        "icon": "🐼",
+        "color": "#2C1810",
+        "tag": "Pen Holder"
+      },
+      {
+        "pair_id": "elephant",
+        "name": "Golden Elephant",
+        "creator": "Sriharini",
+        "icon": "🐘",
+        "color": "#D4AF37",
+        "tag": "Planter"
+      }
+    ],
+    "gameplay": {
+      "moves_counter": true,
+      "timer": true,
+      "reset_button": true,
+      "win_celebration": "Confetti celebration + celebratory badge with discount cheer: 'You know our crafts by heart!'"
+    }
+  },
+  "sections_layout": {
+    "1_header_nav": {
+      "desktop": "Floating frosted pill container (w-full max-w-6xl mx-auto) with glassmorphism bg-[#FAF6EE]/85 backdrop-blur-xl border border-[#2C1810]/10 px-8 py-4 flex items-center justify-between sticky top-4 z-50 rounded-full shadow-sm",
+      "mobile": "Sticky top-0 w-full bg-[#FAF6EE]/95 backdrop-blur-xl border-b border-[#2C1810]/10 px-5 py-4 flex items-center justify-between z-50",
+      "links": [
+        {"label": "Collection", "href": "#collection", "testId": "nav-link-collection"},
+        {"label": "Creators", "href": "#creators", "testId": "nav-link-creators"},
+        {"label": "Process", "href": "#about", "testId": "nav-link-about"},
+        {"label": "Memory Game", "href": "#game", "testId": "nav-link-game"}
+      ],
+      "primary_cta": {
+        "label": "Share Feedback",
+        "href": "https://forms.gle/GPLYPLEdDb7c6qhD7",
+        "target": "_blank",
+        "testId": "nav-feedback-button"
+      }
+    },
+    "2_kinetic_hero": {
+      "layout": "Grid 12-cols on desktop, single column on mobile. Generous vertical breathing room pt-12 pb-20 md:pt-20 md:pb-32",
+      "left_col": "col-span-12 lg:col-span-7 flex flex-col justify-center text-left pr-0 lg:pr-8",
+      "right_col": "col-span-12 lg:col-span-5 flex justify-center items-center mt-10 lg:mt-0",
+      "eyebrow": "Carnival Handmade Boutique • Season 2026",
+      "heading": "Handmade with Creativity. Made to Inspire.",
+      "subheading": "Four young creators — Shishir, Saketh, Sriharini and Tanvi — pouring raw passion into pocket charms, desk guardians, and hand-molded clay wonders. Every piece carries a story.",
+      "ctas": [
+        {"label": "Explore Collection", "href": "#collection", "primary": true, "testId": "hero-explore-button"},
+        {"label": "Play Atelier Game", "href": "#game", "primary": false, "testId": "hero-game-button"}
+      ],
+      "featured_frame": "Arched top silhouette (rounded-t-[120px] rounded-b-3xl) with subtle terracotta double border, floating price badge 'From ₹25', spotlight glow and tactile paper texture overlay."
+    },
+    "3_editorial_marquee": {
+      "text_items": [
+        "FOUR YOUNG ARTISANS",
+        "100% HANDCRAFTED",
+        "SHISHIR • SAKETH • SRIHARINI • TANVI",
+        "NATURAL TERRACOTTA & RECLAIMED WOOD",
+        "FAIR PRICING ₹25 TO ₹75",
+        "MADE WITH LOVE IN EVERY STROKE"
+      ],
+      "style": "bg-[#2C1810] text-[#FAF6EE] py-4 text-sm font-medium tracking-[0.2em] uppercase"
+    },
+    "4_intro_manifesto": {
+      "layout": "Editorial two-column narrative with large decorative quotation mark and subtle botanical/craft doodle watermark",
+      "stats": [
+        {"value": "4", "label": "Young Makers"},
+        {"value": "₹25", "label": "Starting Piece"},
+        {"value": "100%", "label": "Recycled / Earth Safe"},
+        {"value": "Infinite", "label": "Smiles Delivered"}
+      ]
+    },
+    "5_product_collection": {
+      "heading": "The Carnival Collection",
+      "subheading": "Click any creation to reveal its raw materials, making secrets, and the young mind behind it.",
+      "grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8",
+      "card_style": "bg-white border border-[#2C1810]/10 rounded-3xl p-5 hover:border-[#C85A32]/50 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group",
+      "quick_view_modal": "Shadcn Dialog primitive customized into warm cream parchment modal with making stages, materials checklist, creator badge, and direct feedback prompt."
+    },
+    "6_memory_game": {
+      "heading": "Atelier Memory Match",
+      "subheading": "Find the matching pairs of our four creations. Handcrafted fun designed for quick thumbs!",
+      "grid": "grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto",
+      "card_style": "aspect-square rounded-2xl cursor-pointer perspective-1000 transition-transform duration-300 active:scale-95"
+    },
+    "7_meet_creators": {
+      "heading": "The Creative Minds Behind the Collection",
+      "subheading": "Four young visionaries transforming simple sticks, clay, cardboard and shells into joy.",
+      "grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8",
+      "card_style": "bg-[#FAF4E8] border border-[#2C1810]/10 rounded-3xl p-6 text-center hover:-translate-y-1 transition-transform"
+    },
+    "8_about_process_bento": {
+      "heading": "Our Making Philosophy",
+      "subheading": "From backyard foraged shells to finished keepsakes — here is how the magic happens.",
+      "bento_items": [
+        {
+          "span": "col-span-12 md:col-span-8",
+          "title": "Earth First, Plastic Never",
+          "desc": "We hunt for natural dried coconuts, upcycled heavy-duty shipping cardboard, and locally wedged red terracotta clay.",
+          "badge": "Eco Philosophy",
+          "bg": "#F4EBD9"
+        },
+        {
+          "span": "col-span-12 md:col-span-4",
+          "title": "Patience Over Speed",
+          "desc": "Each elephant takes 48 hours of slow shade drying before a single stroke of gold paint is touched.",
+          "badge": "Slow Craft",
+          "bg": "#FAF6EE"
+        },
+        {
+          "span": "col-span-12 md:col-span-4",
+          "title": "Pocket Money Pricing",
+          "desc": "At ₹25 to ₹75, every friend, neighbor, and fellow kid can take home real handmade art.",
+          "badge": "Community Love",
+          "bg": "#FDEED9"
+        },
+        {
+          "span": "col-span-12 md:col-span-8",
+          "title": "Every Imperfection Tells Truth",
+          "desc": "No laser cutters. No factory molds. The slight wobble in our coconut toys is proof of human hands at play.",
+          "badge": "Human Touch",
+          "bg": "#FAF4E8"
+        }
+      ]
+    },
+    "9_feedback_cta_band": {
+      "layout": "Warm Terracotta gradient banner with curved arches and burnished gold buttons",
+      "bg": "bg-gradient-to-br from-[#C85A32] via-[#B34A24] to-[#2C1810]",
+      "heading": "Have Ideas for Our Next Craft?",
+      "subheading": "Your encouragement means the world to our young makers. Tell us which piece you loved or suggest a new creation!",
+      "button_label": "Share Your Feedback",
+      "button_url": "https://forms.gle/GPLYPLEdDb7c6qhD7",
+      "testId": "cta-share-feedback-button"
+    },
+    "10_footer": {
+      "bg": "bg-[#2C1810] text-[#FAF6EE]",
+      "massive_wordmark": "CARNIVAL",
+      "creator_credits": "Proudly created by Shishir (12), Saketh (11), Sriharini (13) & Tanvi (10).",
+      "feedback_link": "https://forms.gle/GPLYPLEdDb7c6qhD7",
+      "links": [
+        {"label": "Back to Top", "href": "#top", "testId": "footer-back-to-top"},
+        {"label": "Google Feedback Form", "href": "https://forms.gle/GPLYPLEdDb7c6qhD7", "target": "_blank", "testId": "footer-feedback-link"}
+      ]
+    }
+  },
+  "interactive_dialogs_and_modals": {
+    "product_modal": {
+      "component": "Shadcn Dialog / DialogContent with custom cream aesthetic",
+      "features": [
+        "High-res product showcase with arch crop",
+        "Price & Creator pill badges",
+        "Handmade Materials checklist with check icons",
+        "Step-by-step Crafting Recipe breakdown",
+        "Maker's personal note and quote",
+        "Close button with accessible data-testid"
+      ]
+    }
+  },
+  "test_attributes": {
+    "required_data_testids": [
+      "site-header",
+      "nav-link-collection",
+      "nav-link-creators",
+      "nav-link-about",
+      "nav-link-game",
+      "nav-feedback-button",
+      "mobile-menu-trigger",
+      "mobile-menu-overlay",
+      "hero-explore-button",
+      "hero-game-button",
+      "product-card-keychain-lightning",
+      "product-card-coconut-superhero",
+      "product-card-panda-pen-holder",
+      "product-card-elephant-planter",
+      "product-modal",
+      "product-modal-close-button",
+      "creator-card-shishir",
+      "creator-card-saketh",
+      "creator-card-sriharini",
+      "creator-card-tanvi",
+      "memory-game-board",
+      "memory-game-reset-button",
+      "memory-game-card",
+      "cta-share-feedback-button",
+      "footer-feedback-link",
+      "footer-back-to-top"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install and verify smooth scrolling with 'lenis' if needed, or import lenis cleanly into index.js or App.js.",
+    "Ensure Google Fonts Cormorant Garamond, Playfair Display and Plus Jakarta Sans are imported in public/index.html or index.css.",
+    "Do not use generic Inter or Space Grotesk for headings. Use font-serif ('Cormorant Garamond' / 'Playfair Display') for an authentic, high-end boutique craft atmosphere.",
+    "The feedback URL MUST be exactly 'https://forms.gle/GPLYPLEdDb7c6qhD7' with target='_blank' rel='noopener noreferrer'.",
+    "All 4 products and their exact prices must be prominently featured: Keychain ₹25, Coconut-shell toy ₹25, Cardboard pen holder ₹50, Hand-painted elephant ₹75.",
+    "All 4 creators must be spotlighted with their names, roles, and handcrafted pieces: Shishir, Saketh, Sriharini, Tanvi.",
+    "Provide the Memory Match Game with 4 pairs (8 cards), interactive flips, moves counter, timer, reset button, and celebratory modal or banner when completed.",
+    "Never use raw transparent backgrounds in navigation, overlays, or dropdowns. Use 'bg-[#FAF6EE]/90 backdrop-blur-xl' or solid tones to ensure high readability.",
+    "Attach all defined data-testid attributes to navigation, hero CTAs, product cards, modal triggers, creators, game board, and feedback links."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "spacing": "2x-3x generous spacing, p-8 to p-16 container pads, max-w-7xl centered wrapper with generous gutter",
+    "anti_slop_rules": "No generic centered templates, no tech blue gradients, no Inter headings, no AI emojis (🤖🧠💭💡) — use Lucide craft icons (Sparkles, Heart, Shield, Zap, Scissors, Hammer, Palette, Gift).",
+    "contrast": "Ensure dark chocolate text (#2C1810) against cream backgrounds (#FAF6EE, #F4EBD9) has APCA / WCAG AAA contrast ratio > 10:1.",
+    "motion": "Use framer-motion variants with custom ease [0.22, 1, 0.36, 1] for soft mechanical luxury feel."
+  }
+}
